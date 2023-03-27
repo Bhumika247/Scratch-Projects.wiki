@@ -36,3 +36,11 @@ Throw The Knife: https://scratch.mit.edu/projects/742937295/
 <img width="375" alt="ttk2" src="https://user-images.githubusercontent.com/81621622/194748886-f61e5cd9-0f6a-4238-be1f-2c283fb7beb1.PNG">
 <img width="706" alt="ttk3" src="https://user-images.githubusercontent.com/81621622/194748892-b17cf65d-db3c-4373-b0f1-702514e2dae9.PNG">
 
+
+### **Project 6**
+Car Park : 
+
+### **Project 7**
+3D Raycasting : 
+
+
